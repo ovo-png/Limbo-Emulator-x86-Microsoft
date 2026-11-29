@@ -37,7 +37,9 @@ arm版本，可以在手机上运行arm架构的系统
 无测试
 
 </details>
+
 ### · Windows(x86/ARM版本)
+
 <details open>
   
 - [x] Windows 11
