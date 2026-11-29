@@ -1,2 +1,1 @@
-# Limbo-Plus-x86-
-zx
+Limbo-Microsoft
