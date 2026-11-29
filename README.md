@@ -1,7 +1,7 @@
 # Limbo-Microsoft
 
 <div align="right">
-<a href="./README.md">中文</a>
+<a href="./README_EN.md">English</a>
 </div>
 
 <div>
@@ -10,9 +10,9 @@
 </a>
 </div>
 
-- A secondary development version of Limbo Emulator.
-- The most enhanced beautified version of Limbo Emulator.
-- The first branch of Limbo Emulator with modified ARM version.
+- Limbo Emulator 的二次开发版本。
+- Limbo Emulator 的最强美化版本。
+- Limbo Emulator 首个修改 ARM 版本的分支。
 
-# Links
+# 链接
 Limbo Emulator: https://github.com/limboemu/
