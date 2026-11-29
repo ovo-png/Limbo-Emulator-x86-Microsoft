@@ -82,3 +82,7 @@ arm版本，可以在手机上运行arm架构的系统
 
 # 链接
 Limbo Emulator: https://github.com/limboemu/
+
+---
+
+<img width="2848" height="802" alt="1000358984" src="https://github.com/user-attachments/assets/bb16e864-4766-41a8-84f7-75fbf3015e56" />
