@@ -1,4 +1,4 @@
-# Limbo-Microsoft
+# Limbo-Emulator-Microsoft
 
 <div align="right">
 <a href="./README_EN.md">English</a>
