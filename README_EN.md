@@ -1,5 +1,9 @@
 # Limbo-Microsoft
 
+<div align="right">
+<a href="./README.md">中文</a>
+</div>
+
 <div>
 <a href="#">
 <img src="https://github.com/user-attachments/assets/cddb085d-c03b-4846-986d-0df6d0f378e2" title="LimboEmulatorPlus" align="right" height="70px" />
