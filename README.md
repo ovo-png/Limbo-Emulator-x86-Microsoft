@@ -63,6 +63,8 @@ arm版本，可以在手机上运行arm架构的系统
 - [x] Windows Server2016
 - [x] Windows Server2022
 
+ - Windows镜像下载:[https://1858052653.share.123pan.cn/123pan/owmlvd-QGA7H](url)
+
 ##### 注意，这些是仅受过测试的系统！
 
 </details>
