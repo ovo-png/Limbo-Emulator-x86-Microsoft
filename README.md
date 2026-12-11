@@ -84,7 +84,8 @@ arm版本，可以在手机上运行arm架构的系统
 </details>
 
 # 链接
-Limbo Emulator: https://github.com/limboemu/
+Limbo Emulator:
+https://github.com/limboemu/limbo.git
 
 ---
 
