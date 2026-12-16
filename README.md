@@ -34,7 +34,7 @@ arm版本，可以在手机上运行arm架构的系统
 
 <details open>
 
-- [x] Android 7
+- [x] Android 6
 
 </details>
 
