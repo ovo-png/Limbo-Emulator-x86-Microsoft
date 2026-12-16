@@ -34,7 +34,7 @@ The ARM version can run ARM-based operating systems on your phone.
 
 <details open>
 
-Not tested
+- [x] Android 6
 
 </details>
 
